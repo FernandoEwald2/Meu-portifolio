@@ -1,6 +1,6 @@
 # 🌐 Meu Portfólio
 
-Este projeto é um exemplo simples de portfólio pessoal desenvolvido com **HTML** e **CSS** puro. Ele pode servir como ponto de partida para você criar o seu próprio portfólio online e publicá-lo facilmente no **GitHub Pages**.
+Este projeto é um exemplo simples de portfólio pessoal desenvolvido com **HTML**, **CSS** e **Bootstrap 5**, sem etapa de build. Ele pode servir como ponto de partida para você criar o seu próprio portfólio online e publicá-lo facilmente no **GitHub Pages**.
 
 Sinta-se à vontade para **baixar**, **customizar** e **usar** este projeto como base para mostrar suas habilidades, experiências e projetos de forma prática e profissional.
 
@@ -9,7 +9,9 @@ Sinta-se à vontade para **baixar**, **customizar** e **usar** este projeto como
 ## 🚀 Recursos Utilizados
 
 - HTML5
-- CSS3
+- CSS3 (tema escuro e animações ao rolar)
+- Bootstrap 5 e Bootstrap Icons (via CDN)
+- JavaScript puro (menu, visualizador dos prints)
 - GitHub Pages para hospedagem gratuita
 
 ---

@@ -1,232 +1,351 @@
 <!DOCTYPE html>
-<html lang="pt-Br">
+<html lang="pt-BR" data-bs-theme="dark">
 
 <head>
-    <meta charset="utf-8">
-<title>Portfólio | Fernando Ewald</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portfólio pessoal de Fernando Ewald, desenvolvedor de software com foco em C#, .NET, Angular, PostgreSQL e soluções em nuvem com AWS.">
-<meta name="author" content="Fernando Ewald">
-<meta name="robots" content="index, follow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fernando Ewald | Desenvolvedor .NET e Angular</title>
+  <meta name="description"
+    content="Portfólio de Fernando Ewald, desenvolvedor de software com foco em C#, .NET, Angular e PostgreSQL.">
+  <meta name="author" content="Fernando Ewald">
+  <meta name="robots" content="index, follow">
 
-<!-- Favicon -->
-<link rel="icon" type="image/x-icon" href="logo.ico">
+  <!-- Prévia ao compartilhar o link (WhatsApp, LinkedIn) -->
+  <meta property="og:title" content="Fernando Ewald | Desenvolvedor .NET e Angular">
+  <meta property="og:description" content="Projetos com C#, .NET, Angular e PostgreSQL.">
+  <meta property="og:image" content="img/gateway-dashboard.png">
+  <meta property="og:type" content="website">
 
-<!-- Bootstrap CSS -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-<!-- Font Awesome -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-
-<!-- Estilo customizado -->
-<link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="logo.ico">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div>
-        <app-root></app-root>
-    </div>
-    <script src="runtime.74f55af2378f111c.js" type="module"></script>
-    <script src="polyfills.cf7cbbc6db5cba55.js" type="module"></script>
-    <script src="main.81adc2ea6ff047c3.js" type="module"></script>
 
-    <div class="toolbar position-relative d-flex justify-content-between align-items-center px-3 py-2" role="banner"
-        style="background-color: #343a40; height: 100px;">
-
-        <!-- Lado esquerdo -->
-        <div class="d-flex align-items-center gap-2">
-            <img class="rounded-circle" width="97" alt="Logo"
-                src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDNudzFhNDhqMHBvODNmdDBicnkyeXd0NjVpeTh5anBvcXFraGc0dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.gif" />
-        </div>
-
-        <!-- Texto central -->
-        <span class="position-absolute start-50 translate-middle-x text-white">
-            <h1 class="neon-text">Bem vindo</h1>
-        </span>
-
-        <!-- Lado direito -->
-        <div class="d-flex align-items-center gap-3">
-            <a aria-label="WhatsApp" target="_blank" rel="noopener"
-                href="https://api.whatsapp.com/send/?phone=5527996860286" title="WhatsApp">
-                <svg id="whatsapp-logo" height="40" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                    <path fill="#fff"
-                        d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
-                </svg>
-            </a>
-            <a aria-label="LinkedIn" target="_blank" rel="noopener" href="https://www.linkedin.com/in/fernando-ewald/"
-                title="LinkedIn">
-                <svg id="linkedin-logo" height="40" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                    <path fill="#fff"
-                        d="M100.28 448H7.4V148.9h92.88zm-46.44-341a53.62 53.62 0 1 1 53.62-53.62 53.63 53.63 0 0 1-53.62 53.62zM447.9 448h-92.68V302.4c0-34.7-12.4-58.4-43.4-58.4-23.6 0-37.6 15.9-43.8 31.3-2.3 5.6-2.8 13.4-2.8 21.2V448h-92.7s1.2-269.2 0-297H266v42.1c12.3-19 34.3-46 83.4-46 60.8 0 106.5 39.7 106.5 124.9z" />
-                </svg>
-            </a>
-            <a aria-label="GitHub" target="_blank" rel="noopener" href="https://github.com/FernandoEwald2"
-                title="GitHub">
-                <svg id="github-logo" height="40" width="40" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
-                    fill="#fff">
-                    <path
-                        d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.38 7.86 10.91.58.11.79-.25.79-.56v-2.02c-3.2.69-3.87-1.39-3.87-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.77 2.73 1.26 3.4.96.1-.75.41-1.26.74-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.3 1.18-3.11-.12-.29-.51-1.47.11-3.07 0 0 .97-.31 3.18 1.18a11.08 11.08 0 0 1 5.8 0c2.2-1.49 3.18-1.18 3.18-1.18.62 1.6.23 2.78.11 3.07.73.81 1.18 1.85 1.18 3.11 0 4.43-2.7 5.4-5.27 5.68.42.36.8 1.08.8 2.17v3.22c0 .31.21.68.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z" />
-                </svg>
-            </a>
-        </div>
-    </div>
-    <div class="fundo">
-        <div class="card m-5 fade-in">
-            <h2>Sobre Mim</h2>
-            <p>
-                Nome: Fernando Nunes Ewald
-            </p>
-            <p>
-                Formação em Análise e Desenvolvimento de Sistemas pelo
-                Centro Universitário FAESA-ES, venho me especializando continuamente em tecnologias que
-                proporcionem soluções práticas, escaláveis e centradas na experiência do usuário.
-            </p>
-            <p>
-                Tenho 44 anos, sou casado e resido em Guarapari-ES.
-            </p>
-
-            <p>
-                Atualmente, estou saindo da minha zona de conforto (Back-End) me aprofundando em <strong>front-end
-                    moderno</strong> e estudando <strong>contêineres com Docker e AWS</strong>, alinhando-me às
-                principais
-                demandas do mercado.
-            </p>
-
-            <h3>Tecnologias</h3>
-            <p>
-                Linguagens: <strong>C#, TypeScript, JavaScript, HTML, CSS,
-                    SQL</strong>, além de boas práticas de desenvolvimento com metodologias ágeis e
-                Lean.
-            </p>
-            <p>
-                Frameworks: <strong> .Net, .Net Core, .Net Framework, Entity Framework, xUnit, Bootstrasp, Angular,
-                    AngularJS</strong>
-            </p>
-            <p>
-                ORM: <strong> Entity Framework, Dapper, NHibernate</strong>
-            </p>
-            <p>
-                Banco de dados: <strong> Oracle e PostgreSql</strong>
-            </p>
-            <p>
-                Ferramentas (CI/CD) e controle de versão: <strong>Jenkins, SonarQube, Git, Github</strong>
-            </p>
-        </div>
-    </div>
-
-    <div class="card m-5 fade-in">
-        <h2>Habilidades</h2>
-        <ul>
-            <li class="typewriter-1">Desenvolvimento de aplicações web com foco em performance e usabilidade.</li>
-            <li class="typewriter-2">Integração de APIs RESTful e SOAP.</li>
-            <li class="typewriter-3">Experiência em metodologias ágeis (Scrum, Kanban).</li>
-            <li class="typewriter-4">Trabalho em equipe e comunicação eficaz.</li>
-            <li class="typewriter-5">Resolução de problemas complexos e pensamento crítico.</li>
+  <!-- Navegação -->
+  <nav class="navbar navbar-expand-md fixed-top topo">
+    <div class="container">
+      <a class="navbar-brand marca" href="#inicio"><span class="marca-sigla">FE</span> Fernando Ewald</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stack">Tecnologias</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
         </ul>
+      </div>
     </div>
+  </nav>
 
-    <div class="card m-5 fade-in">
-        <h2 class="mb-5">Projetos</h2>
-
-        <div class="row gx-4 gy-4">
-            <div class="col-md-6">
-                <div class="card card_projetos p-3">
-                    <div class="header">
-                        <img class="rounded" width="97" alt="Logo"
-                            src="https://img.freepik.com/fotos-gratis/icone-de-relogio-de-calendario-roxo-conceito-de-notificacao-de-lembrete-3d-website-ui-no-fundo-roxo-ilustracao-de-renderizacao-3d_56104-1317.jpg?t=st=1745419842~exp=1745423442~hmac=67b66c943d90281e3109b53ad1079c75b68515775ae7f745ca3acd91bd8f682e&w=826" />
-                        <h3>Cadastro de tarefas</h3>
-                    </div>
-                    <p class="mt-2">Um simples sistema de cadastro de tarefas</p>
-                    <dl class="lista_detalhes_projeto">
-                        <dt>Cadastro de tarefas</dt>
-                        <dd>Gerenciar tarefas</dd>
-
-                        <dt>Cadastro de usuários</dt>
-                        <dd>Gerenciamento de contas e usuarios</dd>
-
-                        <dt>Autenticação</dt>
-                        <dd>Sistema de autenticação de usuário</dd>
-                    </dl>
-
-                    <p class="mt-2">Back-End e Front-End</p>
-
-                    <dl class="lista_detalhes_projeto">
-                        <dt>Back-End</dt>
-                        <p>Desenvolvida com .Net Core</p>
-                        <dd>* Api de autenticação</dd>
-
-                        <p>
-                            A Api esta dividida em camadas.<br>Para uma maior segurança dados sensíveis como login e
-                            senha para autenticar no banco de dados foram inseridos em variáveis de ambiente
-                            para evitar que ficassem expostos diretamente no código, juntamente com a chave secreta
-                            que é utilizada na criptografia dos tokens JWT.<br>Foi criado uma paginação padrão para as listas.<br>Foi implementado
-                            também testes unitários para as classes de entidades.<br>DOWNLOAD <a
-                                href="https://github.com/FernandoEwald2/Desafio_Api/archive/refs/heads/main.zip"
-                                download>
-                                <i class="fa fa-download" aria-hidden="true"></i>
-                            </a>
-                        </p>
-
-                        <dt>Front-End</dt>
-                        <p>Foi criado para ser minimamente responsivo.
-                            <br>Construído em Angular
-                        </p>
-                        <dd>* Segurança reqsuisição</dd>
-                        <p>
-                            A senha não é passada em forma de texto livre, é tratada antes da requisição
-
-                            <br>DOWNLOAD <a
-                                href="https://github.com/FernandoEwald2/Desafio/archive/refs/heads/master.zip" download>
-                                <i class="fa fa-download" aria-hidden="true"></i>
-                            </a>
-                        </p>
-                    </dl>
-                </div>
-            </div>
-
-            <div class="col-md-6">
-                <div class="card card_projetos p-3">
-                    <div class="header">
-                        <img class="rounded" width="95" alt="Logo"
-                            src="https://img.freepik.com/vetores-gratis/ilustracao-do-conceito-abstrato-de-aplicativo-de-rotina-para-criancas-aplicativo-para-dispositivos-moveis-de-rotina-para-criancas-aplicativo-para-recem-nascidos-software-de-hora-de-dormir-da-crianca-solucao-de-programacao-para-criancas-rastreamento-de-atividades_335657-3503.jpg?t=st=1745442710~exp=1745446310~hmac=6097344329ad1b05401eaa3ebd0f5764dc80b6eaec127fd08988083dc602709a&w=740" />
-                        <h3>Portifólio</h3>
-                    </div>
-                    <p class="mt-2">Uma landing page para apresentar meus projetos :</p>
-                    <p>Apenas uma página estática para expor alguns dos meu projetos e servir como um portifólio.
-                        <br> Se esse modelo te interessou, fique a vontade para baixar e utilizar como base.
-                        <br>DOWNLOAD <a
-                                href="https://github.com/FernandoEwald2/Meu-portifolio/archive/refs/heads/main.zip" download>
-                                <i class="fa fa-download" aria-hidden="true"></i>
-                            </a>
-                    </p>
-                </div>
-
-            </div>
-            <div class="col-md-6">
-                <div class="card card_projetos p-3">
-                    <img class="rounded mb-2" src="https://i.poweredtemplates.com/i/cl/00/510/ppt_animation_332.gif"
-                        width="84" height="56" alt="Homens Trabalhando">
-                    <p>Estamos trabalhando para atualizar esta página com os projetos</p>
-                </div>
-            </div>
-            <div class="col-md-6">
-                <div class="card card_projetos p-3">
-                    <img class="rounded mb-2" src="https://i.poweredtemplates.com/i/cl/00/510/ppt_animation_332.gif"
-                        width="84" height="56" alt="Homens Trabalhando">
-                    <p>Estamos trabalhando para atualizar esta página com os projetos</p>
-                </div>
-            </div>
+  <!-- Apresentação -->
+  <header id="inicio" class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-7 revelar">
+          <p class="hero-saudacao"><span class="ponto-online"></span> Disponível para novos projetos</p>
+          <h1 class="hero-titulo">Olá, eu sou o <span class="destaque">Fernando Ewald</span>.</h1>
+          <p class="hero-cargo">Desenvolvedor <span id="digitando" class="digitando">C# / .NET</span></p>
+          <p class="hero-texto">
+            Crio sistemas web completos, da API ao painel: back-end em .NET, front-end em Angular,
+            dados em PostgreSQL e tudo empacotado em Docker. Gosto de resolver problemas práticos
+            com integrações que funcionam de verdade.
+          </p>
+          <div class="d-flex flex-wrap gap-2 mt-4">
+            <a href="#projetos" class="btn btn-destaque btn-lg">Ver projetos</a>
+            <a href="#contato" class="btn btn-outline-light btn-lg">Fale comigo</a>
+          </div>
+          <div class="redes mt-4">
+            <a href="https://github.com/FernandoEwald2" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/fernando-ewald/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://api.whatsapp.com/send/?phone=5527996860286" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
         </div>
-    </div>
-
-    <div class="card m-5 col-4 fade-in">
-        <h2>Contato</h2>
-
-        <div class="row col-12">
-            <p>Email: fernando@localinfo.com.br</p>
-            <p>Telefone: (27) 9 9686-0286</p>
+        <div class="col-lg-5 d-none d-lg-block revelar">
+          <div class="codigo">
+            <div class="codigo-barra"><span></span><span></span><span></span><small>Desenvolvedor.cs</small></div>
+<pre><code><span class="k">public record</span> <span class="t">Desenvolvedor</span>
+{
+  <span class="k">public string</span> Nome   = <span class="s">"Fernando Ewald"</span>;
+  <span class="k">public string</span> Cidade = <span class="s">"Guarapari - ES"</span>;
+  <span class="k">public string</span>[] Stack =
+  [
+    <span class="s">"C#"</span>, <span class="s">".NET"</span>, <span class="s">"Angular"</span>,
+    <span class="s">"PostgreSQL"</span>, <span class="s">"Docker"</span>
+  ];
+  <span class="k">public bool</span> Aprendendo = <span class="k">true</span>;
+}</code></pre>
+          </div>
         </div>
+      </div>
     </div>
+  </header>
+
+  <main>
+
+    <!-- Sobre -->
+    <section id="sobre" class="secao">
+      <div class="container">
+        <h2 class="secao-titulo revelar"><span>01.</span> Sobre mim</h2>
+        <div class="row g-4">
+          <div class="col-lg-7 revelar">
+            <p>
+              Sou <strong>Fernando Nunes Ewald</strong>, formado em Análise e Desenvolvimento de Sistemas pelo
+              Centro Universitário FAESA-ES. Tenho 44 anos, sou casado e moro em Guarapari-ES.
+            </p>
+            <p>
+              Minha base é o <strong>back-end com C# e .NET</strong>: APIs em camadas, regras de negócio,
+              integrações REST e SOAP, bancos Oracle e PostgreSQL. Nos últimos tempos saí da zona de conforto
+              e passei a entregar também o <strong>front-end moderno em Angular</strong>, além de
+              <strong>contêineres com Docker</strong> e estudos de <strong>AWS</strong>.
+            </p>
+            <p>
+              Trabalho com metodologias ágeis (Scrum e Kanban), gosto de código organizado, testado e fácil
+              de manter, e de conversar com quem vai usar o sistema para entender o problema de verdade.
+            </p>
+          </div>
+          <div class="col-lg-5 revelar">
+            <ul class="fatos">
+              <li><i class="bi bi-mortarboard"></i><div><strong>Formação</strong><span>Análise e Desenvolvimento de Sistemas, FAESA-ES</span></div></li>
+              <li><i class="bi bi-geo-alt"></i><div><strong>Localização</strong><span>Guarapari-ES · trabalho remoto</span></div></li>
+              <li><i class="bi bi-diagram-3"></i><div><strong>Foco</strong><span>APIs .NET, painéis Angular e integrações</span></div></li>
+              <li><i class="bi bi-people"></i><div><strong>Forma de trabalho</strong><span>Scrum, Kanban, Lean</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tecnologias -->
+    <section id="stack" class="secao secao-alt">
+      <div class="container">
+        <h2 class="secao-titulo revelar"><span>02.</span> Tecnologias</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 revelar">
+            <div class="cartao h-100">
+              <h3><i class="bi bi-hdd-stack"></i> Back-end</h3>
+              <div class="selos">
+                <span>C#</span><span>.NET / .NET Core</span><span>.NET Framework</span><span>ASP.NET Web API</span>
+                <span>Entity Framework</span><span>Dapper</span><span>NHibernate</span><span>xUnit</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 revelar">
+            <div class="cartao h-100">
+              <h3><i class="bi bi-window"></i> Front-end</h3>
+              <div class="selos">
+                <span>Angular</span><span>AngularJS</span><span>TypeScript</span><span>JavaScript</span>
+                <span>HTML</span><span>CSS / SCSS</span><span>Bootstrap</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 revelar">
+            <div class="cartao h-100">
+              <h3><i class="bi bi-database"></i> Dados</h3>
+              <div class="selos">
+                <span>PostgreSQL</span><span>Oracle</span><span>SQL</span><span>Migrations (EF Core)</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 revelar">
+            <div class="cartao h-100">
+              <h3><i class="bi bi-box-seam"></i> Infra e DevOps</h3>
+              <div class="selos">
+                <span>Docker</span><span>Docker Compose</span><span>nginx</span><span>AWS (estudando)</span>
+                <span>Jenkins</span><span>SonarQube</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 revelar">
+            <div class="cartao h-100">
+              <h3><i class="bi bi-plug"></i> Integrações</h3>
+              <div class="selos">
+                <span>APIs REST</span><span>SOAP</span><span>JWT</span><span>Meta Graph API</span><span>Background workers</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 revelar">
+            <div class="cartao h-100">
+              <h3><i class="bi bi-git"></i> Versão e processo</h3>
+              <div class="selos">
+                <span>Git</span><span>GitHub</span><span>Scrum</span><span>Kanban</span><span>Lean</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="secao">
+      <div class="container">
+        <h2 class="secao-titulo revelar"><span>03.</span> Projetos</h2>
+
+        <!-- Projeto em destaque: gateway -->
+        <article class="destaque-projeto revelar">
+          <div class="row g-4 g-lg-5">
+            <div class="col-lg-6">
+              <span class="etiqueta"><i class="bi bi-star-fill"></i> Em produção</span>
+              <h3 class="projeto-titulo">Gateway Canal Pro → Catálogo do WhatsApp Business</h3>
+              <p class="projeto-resumo">
+                Uma imobiliária publica os imóveis no Canal Pro (OLX, ZAP Imóveis e Viva Real) e precisava
+                manter o <strong>catálogo do WhatsApp Business</strong> igual aos anúncios, sem cadastrar
+                tudo duas vezes. O sistema lê os anúncios, guarda numa base própria e envia ao catálogo
+                só o que é novo, mudou ou saiu do ar.
+              </p>
+
+              <h4 class="subtitulo">O que o painel faz</h4>
+              <ul class="lista-check">
+                <li>Lê os anúncios do portal (página da ZAP/OLX ou feed XML VRSync)</li>
+                <li>Cria, atualiza e remove produtos no catálogo da Meta, em lotes</li>
+                <li>Envia só o que mudou, comparando um <em>hash</em> do conteúdo</li>
+                <li>Encontra duplicados com nota de 0 a 100 (código, preço, nome, área e bairro)</li>
+                <li>Permite ajustar título, descrição e preço antes de publicar</li>
+                <li>Sincroniza sozinho em intervalos e guarda o histórico de cada execução</li>
+              </ul>
+
+              <div class="d-flex flex-wrap gap-2 mt-4">
+                <a href="https://painel.localinfo.com.br" id="link-gateway" class="btn btn-destaque" target="_blank" rel="noopener">
+                  <i class="bi bi-box-arrow-up-right"></i> Acessar o sistema
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <h4 class="subtitulo mt-lg-0">Ficha técnica</h4>
+              <dl class="ficha">
+                <dt>Back-end</dt><dd>.NET 9 · ASP.NET Core Web API · Entity Framework Core · JWT</dd>
+                <dt>Front-end</dt><dd>Angular 20 (standalone, signals) · Bootstrap 5</dd>
+                <dt>Banco</dt><dd>PostgreSQL com migrations</dd>
+                <dt>Integração</dt><dd>Meta Graph API (catálogo, envio em lotes <code>items_batch</code>)</dd>
+                <dt>Infra</dt><dd>Docker Compose: Postgres + API + nginx servindo o painel</dd>
+                <dt>Qualidade</dt><dd>Testes xUnit dos leitores de anúncios e das regras de conciliação</dd>
+                <dt>Arquitetura</dt><dd>Controllers → Services → Repositories, worker em segundo plano</dd>
+              </dl>
+
+              <div class="fluxo" aria-label="Fluxo do sistema">
+                <div class="fluxo-passo"><i class="bi bi-house-door"></i><span>Canal Pro<br><small>ZAP · OLX · XML</small></span></div>
+                <i class="bi bi-arrow-right fluxo-seta"></i>
+                <div class="fluxo-passo"><i class="bi bi-database"></i><span>API .NET<br><small>PostgreSQL</small></span></div>
+                <i class="bi bi-arrow-right fluxo-seta"></i>
+                <div class="fluxo-passo"><i class="bi bi-whatsapp"></i><span>Catálogo<br><small>WhatsApp</small></span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3 mt-2">
+            <div class="col-md-4">
+              <button type="button" class="print" data-bs-toggle="modal" data-bs-target="#visualizador"
+                data-img="img/gateway-dashboard.png" data-legenda="Dashboard: situação dos imóveis e últimas sincronizações">
+                <img src="img/gateway-dashboard.png" alt="Dashboard do painel" loading="lazy">
+                <span>Dashboard</span>
+              </button>
+            </div>
+            <div class="col-md-4">
+              <button type="button" class="print" data-bs-toggle="modal" data-bs-target="#visualizador"
+                data-img="img/gateway-imoveis.png" data-legenda="Imóveis lidos do portal, com status e escolha do que vai ao catálogo">
+                <img src="img/gateway-imoveis.png" alt="Lista de imóveis" loading="lazy">
+                <span>Imóveis</span>
+              </button>
+            </div>
+            <div class="col-md-4">
+              <button type="button" class="print" data-bs-toggle="modal" data-bs-target="#visualizador"
+                data-img="img/gateway-catalogo.png" data-legenda="Catálogo do WhatsApp lido direto da Meta e conferência de duplicados">
+                <img src="img/gateway-catalogo.png" alt="Catálogo do WhatsApp" loading="lazy">
+                <span>Catálogo WhatsApp</span>
+              </button>
+            </div>
+          </div>
+          <p class="nota mt-3"><i class="bi bi-info-circle"></i> Telas com dados fictícios para preservar o cliente.</p>
+        </article>
+
+        <!-- Outros projetos -->
+        <div class="row g-4 mt-2">
+          <div class="col-md-6 revelar">
+            <article class="cartao h-100 projeto">
+              <div class="projeto-topo"><i class="bi bi-check2-square"></i>
+                <div class="projeto-links">
+                  <a href="https://github.com/FernandoEwald2/Desafio_Api" target="_blank" rel="noopener" title="API no GitHub"><i class="bi bi-github"></i> API</a>
+                  <a href="https://github.com/FernandoEwald2/Desafio" target="_blank" rel="noopener" title="Front-end no GitHub"><i class="bi bi-github"></i> Front</a>
+                </div>
+              </div>
+              <h3>Cadastro de tarefas</h3>
+              <p>
+                Sistema de tarefas com cadastro de usuários e autenticação. API em camadas com .NET Core,
+                tokens JWT, dados sensíveis em variáveis de ambiente, paginação padrão nas listas e testes
+                unitários. Front-end em Angular, responsivo, com a senha tratada antes da requisição.
+              </p>
+              <div class="selos selos-pequenos"><span>.NET Core</span><span>JWT</span><span>Angular</span><span>Testes unitários</span></div>
+            </article>
+          </div>
+          <div class="col-md-6 revelar">
+            <article class="cartao h-100 projeto">
+              <div class="projeto-topo"><i class="bi bi-person-badge"></i>
+                <div class="projeto-links">
+                  <a href="https://github.com/FernandoEwald2/Meu-portifolio" target="_blank" rel="noopener" title="Código no GitHub"><i class="bi bi-github"></i> Código</a>
+                </div>
+              </div>
+              <h3>Este portfólio</h3>
+              <p>
+                Página estática publicada no GitHub Pages, feita com HTML, CSS e Bootstrap, sem build.
+                Fique à vontade para usar como base para o seu.
+              </p>
+              <div class="selos selos-pequenos"><span>HTML</span><span>CSS</span><span>Bootstrap 5</span><span>GitHub Pages</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="secao secao-alt">
+      <div class="container">
+        <h2 class="secao-titulo revelar"><span>04.</span> Contato</h2>
+        <p class="revelar contato-texto">Tem um projeto, uma vaga ou uma ideia? Vamos conversar.</p>
+        <div class="row g-3 revelar">
+          <div class="col-sm-6 col-lg-3">
+            <a class="contato" href="mailto:fernando@localinfo.com.br"><i class="bi bi-envelope"></i><span>E-mail<small>fernando@localinfo.com.br</small></span></a>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <a class="contato" href="https://api.whatsapp.com/send/?phone=5527996860286" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i><span>WhatsApp<small>(27) 9 9686-0286</small></span></a>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <a class="contato" href="https://www.linkedin.com/in/fernando-ewald/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i><span>LinkedIn<small>/in/fernando-ewald</small></span></a>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <a class="contato" href="https://github.com/FernandoEwald2" target="_blank" rel="noopener"><i class="bi bi-github"></i><span>GitHub<small>FernandoEwald2</small></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">Feito por Fernando Ewald · <span id="ano"></span></div>
+  </footer>
+
+  <!-- Visualizador dos prints -->
+  <div class="modal fade" id="visualizador" tabindex="-1" aria-labelledby="visualizador-legenda" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="visualizador-legenda"></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body p-0"><img id="visualizador-img" class="img-fluid w-100" alt=""></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 
 </html>
