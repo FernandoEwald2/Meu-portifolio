@@ -13,7 +13,7 @@
   <!-- Prévia ao compartilhar o link (WhatsApp, LinkedIn) -->
   <meta property="og:title" content="Fernando Ewald | Desenvolvedor .NET e Angular">
   <meta property="og:description" content="Projetos com C#, .NET, Angular e PostgreSQL.">
-  <meta property="og:image" content="img/gateway-dashboard.png">
+  <meta property="og:image" content="img/apigw-dashboard.jpg">
   <meta property="og:type" content="website">
 
   <link rel="icon" type="image/x-icon" href="logo.ico">
@@ -150,7 +150,7 @@
             <div class="cartao h-100">
               <h3><i class="bi bi-database"></i> Dados</h3>
               <div class="selos">
-                <span>PostgreSQL</span><span>Oracle</span><span>SQL</span><span>Migrations (EF Core)</span>
+                <span>PostgreSQL</span><span>Oracle</span><span>SQL</span><span>Valkey / Redis</span><span>Migrations (EF Core)</span>
               </div>
             </div>
           </div>
@@ -158,7 +158,7 @@
             <div class="cartao h-100">
               <h3><i class="bi bi-box-seam"></i> Infra e DevOps</h3>
               <div class="selos">
-                <span>Docker</span><span>Docker Compose</span><span>nginx</span><span>AWS (estudando)</span>
+                <span>Docker</span><span>Docker Compose</span><span>Nginx</span><span>Cloudflare</span><span>VPS Linux</span><span>AWS (estudando)</span>
                 <span>Jenkins</span><span>SonarQube</span>
               </div>
             </div>
@@ -167,7 +167,7 @@
             <div class="cartao h-100">
               <h3><i class="bi bi-plug"></i> Integrações</h3>
               <div class="selos">
-                <span>APIs REST</span><span>SOAP</span><span>JWT</span><span>Meta Graph API</span><span>Background workers</span>
+                <span>APIs REST</span><span>SOAP</span><span>JWT</span><span>Meta Graph API</span><span>YARP</span><span>Background workers</span>
               </div>
             </div>
           </div>
@@ -188,12 +188,89 @@
       <div class="container">
         <h2 class="secao-titulo revelar"><span>03.</span> Projetos</h2>
 
-        <!-- Projeto em destaque: gateway -->
+        <!-- Projeto em destaque: API Gateway (publicado) -->
         <article class="destaque-projeto revelar">
           <div class="row g-4 g-lg-5">
             <div class="col-lg-6">
-              <span class="etiqueta"><i class="bi bi-star-fill"></i> Em produção</span>
-              <h3 class="projeto-titulo">Gateway Canal Pro → Catálogo do WhatsApp Business</h3>
+              <span class="etiqueta"><i class="bi bi-broadcast"></i> No ar</span>
+              <h3 class="projeto-titulo">API Gateway Multi-Tenant</h3>
+              <p class="projeto-resumo">
+                Plataforma de API Gateway compartilhada: cada cliente cadastra as rotas das suas APIs e os
+                consumidores acessam tudo por um <strong>endereço central</strong>, que identifica o cliente,
+                aplica as políticas de segurança e de consumo e encaminha ao destino real.
+              </p>
+
+              <h4 class="subtitulo">O que a plataforma faz</h4>
+              <ul class="lista-check">
+                <li>Encaminha o tráfego com YARP; rotas recarregadas do banco sem reiniciar</li>
+                <li>Chaves de API por cliente: geração, rotação com carência e revogação (só o hash fica salvo)</li>
+                <li>Limites por cliente e por rota: requisições por minuto, cotas, simultâneas e timeout</li>
+                <li>Idempotência: a mesma escrita repetida chega ao destino uma única vez</li>
+                <li>Restrição por país, IPs liberados e bloqueio de destinos internos (SSRF)</li>
+                <li>Painel com dashboard de consumo, login com 2FA e perfis de acesso</li>
+              </ul>
+
+              <div class="d-flex flex-wrap gap-2 mt-4">
+                <a href="https://painel.localinfo.com.br" class="btn btn-destaque" target="_blank" rel="noopener">
+                  <i class="bi bi-box-arrow-up-right"></i> Acessar o painel
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <h4 class="subtitulo mt-lg-0">Ficha técnica</h4>
+              <dl class="ficha">
+                <dt>Back-end</dt><dd>.NET 10 · ASP.NET Core · YARP (proxy reverso) · EF Core 10</dd>
+                <dt>Front-end</dt><dd>Angular 22 · Bootstrap (só CSS) · tema claro e escuro</dd>
+                <dt>Dados</dt><dd>PostgreSQL · Valkey (contadores de limite e cotas)</dd>
+                <dt>Segurança</dt><dd>JWT + 2FA · chaves com hash SHA-256 · CSP rígida no painel</dd>
+                <dt>Infra</dt><dd>Docker Compose em VPS · Nginx de borda · Cloudflare com HTTPS</dd>
+                <dt>Qualidade</dt><dd>Testes de integração xUnit · teste ponta a ponta no ambiente no ar</dd>
+                <dt>Arquitetura</dt><dd>Domain · Application · Infrastructure · Runtime e Management API separados</dd>
+              </dl>
+
+              <div class="fluxo" aria-label="Fluxo do gateway">
+                <div class="fluxo-passo"><i class="bi bi-phone"></i><span>Consumidores<br><small>apps · sites</small></span></div>
+                <i class="bi bi-arrow-right fluxo-seta"></i>
+                <div class="fluxo-passo"><i class="bi bi-shield-check"></i><span>Gateway<br><small>Nginx · YARP</small></span></div>
+                <i class="bi bi-arrow-right fluxo-seta"></i>
+                <div class="fluxo-passo"><i class="bi bi-hdd-network"></i><span>APIs<br><small>dos clientes</small></span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3 mt-2">
+            <div class="col-md-4">
+              <button type="button" class="print" data-bs-toggle="modal" data-bs-target="#visualizador"
+                data-img="img/apigw-dashboard.jpg" data-legenda="Dashboard de consumo: requisições, barradas e falhas por período">
+                <img src="img/apigw-dashboard.jpg" alt="Dashboard do API Gateway" loading="lazy">
+                <span>Dashboard</span>
+              </button>
+            </div>
+            <div class="col-md-4">
+              <button type="button" class="print" data-bs-toggle="modal" data-bs-target="#visualizador"
+                data-img="img/apigw-rotas.jpg" data-legenda="Rotas do cliente: caminho público, destino, métodos e autenticação">
+                <img src="img/apigw-rotas.jpg" alt="Cadastro de rotas" loading="lazy">
+                <span>Rotas</span>
+              </button>
+            </div>
+            <div class="col-md-4">
+              <button type="button" class="print" data-bs-toggle="modal" data-bs-target="#visualizador"
+                data-img="img/apigw-chaves.jpg" data-legenda="Chaves de API: geração, rotação e revogação">
+                <img src="img/apigw-chaves.jpg" alt="Chaves de API" loading="lazy">
+                <span>Chaves de API</span>
+              </button>
+            </div>
+          </div>
+          <p class="nota mt-3"><i class="bi bi-info-circle"></i> Telas com dados de exemplo.</p>
+        </article>
+
+        <!-- Integração da imobiliária (em desenvolvimento) -->
+        <article class="destaque-projeto destaque-secundario revelar mt-4">
+          <div class="row g-4 g-lg-5">
+            <div class="col-lg-6">
+              <span class="etiqueta etiqueta-dev"><i class="bi bi-tools"></i> Em desenvolvimento</span>
+              <h3 class="projeto-titulo">Integração Canal Pro → Catálogo do WhatsApp Business</h3>
               <p class="projeto-resumo">
                 Uma imobiliária publica os imóveis no Canal Pro (OLX, ZAP Imóveis e Viva Real) e precisava
                 manter o <strong>catálogo do WhatsApp Business</strong> igual aos anúncios, sem cadastrar
@@ -210,12 +287,6 @@
                 <li>Permite ajustar título, descrição e preço antes de publicar</li>
                 <li>Sincroniza sozinho em intervalos e guarda o histórico de cada execução</li>
               </ul>
-
-              <div class="d-flex flex-wrap gap-2 mt-4">
-                <a href="https://painel.localinfo.com.br" id="link-gateway" class="btn btn-destaque" target="_blank" rel="noopener">
-                  <i class="bi bi-box-arrow-up-right"></i> Acessar o sistema
-                </a>
-              </div>
             </div>
 
             <div class="col-lg-6">
@@ -243,22 +314,22 @@
           <div class="row g-3 mt-2">
             <div class="col-md-4">
               <button type="button" class="print" data-bs-toggle="modal" data-bs-target="#visualizador"
-                data-img="img/gateway-dashboard.png" data-legenda="Dashboard: situação dos imóveis e últimas sincronizações">
-                <img src="img/gateway-dashboard.png" alt="Dashboard do painel" loading="lazy">
+                data-img="img/imobiliaria-dashboard.png" data-legenda="Dashboard: situação dos imóveis e últimas sincronizações">
+                <img src="img/imobiliaria-dashboard.png" alt="Dashboard do painel" loading="lazy">
                 <span>Dashboard</span>
               </button>
             </div>
             <div class="col-md-4">
               <button type="button" class="print" data-bs-toggle="modal" data-bs-target="#visualizador"
-                data-img="img/gateway-imoveis.png" data-legenda="Imóveis lidos do portal, com status e escolha do que vai ao catálogo">
-                <img src="img/gateway-imoveis.png" alt="Lista de imóveis" loading="lazy">
+                data-img="img/imobiliaria-imoveis.png" data-legenda="Imóveis lidos do portal, com status e escolha do que vai ao catálogo">
+                <img src="img/imobiliaria-imoveis.png" alt="Lista de imóveis" loading="lazy">
                 <span>Imóveis</span>
               </button>
             </div>
             <div class="col-md-4">
               <button type="button" class="print" data-bs-toggle="modal" data-bs-target="#visualizador"
-                data-img="img/gateway-catalogo.png" data-legenda="Catálogo do WhatsApp lido direto da Meta e conferência de duplicados">
-                <img src="img/gateway-catalogo.png" alt="Catálogo do WhatsApp" loading="lazy">
+                data-img="img/imobiliaria-catalogo.png" data-legenda="Catálogo do WhatsApp lido direto da Meta e conferência de duplicados">
+                <img src="img/imobiliaria-catalogo.png" alt="Catálogo do WhatsApp" loading="lazy">
                 <span>Catálogo WhatsApp</span>
               </button>
             </div>

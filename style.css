@@ -347,6 +347,17 @@ strong {
   padding: 0.25rem 0.75rem;
 }
 
+.destaque-secundario {
+  border-color: var(--borda);
+  background: var(--cartao);
+}
+
+.etiqueta-dev {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.1);
+  border-color: rgba(251, 191, 36, 0.3);
+}
+
 .projeto-titulo {
   font-size: clamp(1.4rem, 2.6vw, 1.9rem);
   font-weight: 700;
